@@ -9,10 +9,6 @@ Following table describes implementation status of
 		<th>arm64</th>
 	</tr>
 	<tr>
-		<td>/dh/x25519</td>
-		<td colspan="3">Relies on /math/fp25519</td>
-	</tr> 
-	<tr>
 		<td>/dh/fourQ</td>
 		<td>No</td>
 		<td>Yes</td>
@@ -39,13 +35,25 @@ Following table describes implementation status of
 		<td colspan="3">Relies on /math/fp448</td>
 	</tr>
 	<tr>
-		<td>/dh/ed25519</td>
-		<td colspan="3">Relies on /math/fp25519</td>
-	</tr>
-	<tr>
 		<td>/ecc/p384</td>
 		<td>&nbsp;</td>
 		<td>Yes</td>
 		<td>Yes</td>
 	</tr>	
+	<tr>
+		<td>/math/fp25519</td>
+		<td>Yes</td>
+		<td>Yes</td>
+		<td>No</td>
+	</tr> 
+	<tr>
+		<td>/math/fp448</td>
+		<td>Yes</td>
+		<td>Yes</td>
+		<td>No</td>
+	</tr> 
+	<tr>
+		<td>/sign/ed25519</td>
+		<td colspan="3">Relies on /math/fp25519</td>
+	</tr>
 </table>
