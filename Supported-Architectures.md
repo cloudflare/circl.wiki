@@ -2,8 +2,7 @@ Generic Go code allows simpler implementations across different architectures. H
 
 Following table describes implementation status of
 
-| package | generic code | amd64 | arm64 |
-|---------|--------------|-------|-------|
-| /dh/fourQ   | No | Yes | No |
+<table>
+<tr><th>package</th><th>generic code</th><th>amd64</th><th>arm64</th></tr>
 <tr><td> /dh/x25519 </td><td colspan="3">Relies on ``/math/fp25519``</td></tr> 
-|xxx |a|b|c|
+</table>
