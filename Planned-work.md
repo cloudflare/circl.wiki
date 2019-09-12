@@ -6,7 +6,13 @@ We plan to add following algorithms:
 	* Falcon
 
 * PQ key exchanges
-	* HRSS
+	* cSIDH
+        * HRSS
+        * Kyber
 
 * Key exchanges: 
 	* X22519/X448 (ARM64 implementation)
+
+* Signature schemes
+        * Ed448
+       
