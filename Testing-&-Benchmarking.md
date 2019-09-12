@@ -1,15 +1,15 @@
 Library comes with number of make targets which are used for testing, benchmarking and during CI runs:
 
-    * ``test``: performs testing of the binary.
-    * ``bench``: runs benchmarks.
-    * ``cover``: produces coverage.
-    * ``lint``: runs set of linters on the code base
+* ``test``: performs testing of the binary.
+* ``bench``: runs benchmarks.
+* ``cover``: produces coverage.
+* ``lint``: runs set of linters on the code base
 
 Additionally user can set following environment variables:
 
-    * ``GO``: path to the GO executable (default "go")
-    * ``NOASM``: indicates whether assembly implementation must or can't be used (default 0 - ASM used)
-    * ``OPTS``: free text, options to be passed to "go test" tool (default "-v")
+* ``GO``: path to the GO executable (default "go")
+* ``NOASM``: indicates whether assembly implementation must or can't be used (default 0 - ASM used)
+* ``OPTS``: free text, options to be passed to "go test" tool (default "-v")
 
 Makefile ensures environment for testing is set correctly and tests are executed in same fashion every time.
 
