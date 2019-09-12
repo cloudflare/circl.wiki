@@ -5,4 +5,4 @@ Following table describes implementation status of
 | package | generic code | amd64 | arm64 |
 |---------|--------------|-------|-------|
 | /dh/fourQ   | No | Yes | No |
-| /dh/x25519 <td colspan="2"> Relies on ``/math/fp25519`` </td> 
+| /dh/x25519 <td colspan="3"> Relies on ``/math/fp25519`` </td> 
