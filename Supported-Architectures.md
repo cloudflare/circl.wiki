@@ -6,3 +6,4 @@ Following table describes implementation status of
 |---------|--------------|-------|-------|
 | /dh/fourQ   | No | Yes | No |
 <tr><td> /dh/x25519 </td><td colspan="3">Relies on ``/math/fp25519``</td></tr> 
+|xxx |a|b|c|
