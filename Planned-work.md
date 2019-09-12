@@ -6,7 +6,6 @@ We plan to add following algorithms:
 ** Falcon
 
 * PQ key exchanges
-
 ** HRSS
 
 * Key exchanges: 
