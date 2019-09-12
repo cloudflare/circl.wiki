@@ -1,6 +1,6 @@
 Generic Go code allows simpler implementations across different architectures. However, implementations specific for amd64 and arm64 can be adopted if improves the performance of the package.
 
-Following table describes implementation status of
+Following table describes implementation status of generic code as well as platform specific.
 <table>
 	<tr>
 		<th>package</th>
