@@ -1,18 +1,18 @@
 We plan to add following algorithms:
 * PQ signatures
 
-	* Dilithium
-	* PICNIC2
+	* :heavy_check_mark: Dilithium
+	* :heavy_check_mark: SLH-DSA
 	* Falcon
 
 * PQ key exchanges
-	* cSIDH
+	* :heavy_check_mark: cSIDH
 	* HRSS
-        * Kyber
+        * :heavy_check_mark: Kyber
 
 * Key exchanges: 
 	* X22519/X448 (ARM64 implementation)
 
 * Signature schemes
-	* Ed448
+	* :heavy_check_mark: Ed448 
        
